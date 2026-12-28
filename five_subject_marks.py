@@ -1,0 +1,11 @@
+subject_1 = int(input("Enter marks of Subject 1: "))
+subject_2 = int(input("Enter marks of Subject 2: "))
+subject_3 = int(input("Enter marks of Subject 3: "))
+subject_4 = int(input("Enter marks of Subject 4: "))
+subject_5 = int(input("Enter marks of Subject 5: "))
+total_marks = subject_1 + subject_2 + subject_3 + subject_4 + subject_5
+print("Total marks =", total_marks)
+average = total_marks / 5
+print("Average Marks =", average)
+percentage = total_marks / 500 * 100
+print("Percentage =", round(percentage, 2), "%")

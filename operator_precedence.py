@@ -1,0 +1,8 @@
+print("5 + 3 * 2 =", 5 + 3 * 2)
+print("(5 + 3) * 2 =", (5 + 3) * 2)
+print("2 ** 3 ** 2 =", 2 ** 3 ** 2)
+print("-2 ** 2 =", -2 ** 2)
+print("10 - 4 + 2 =", 10 - 4 + 2)
+expression = input("Enter a mathematical expression: ")
+answer = eval(expression)
+print("The value of", expression, "is", answer)

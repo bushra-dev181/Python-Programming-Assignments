@@ -1,0 +1,7 @@
+print("hello world!")
+print("Welcome to python programming!")
+print("Python", "was", "created", "by", "Guido van Rossum")
+print("python", "java", "C++", sep="|")
+print("First Released in", end=" ")
+print(1991)
+print("Language:\tPython\nVersion:\t3")
